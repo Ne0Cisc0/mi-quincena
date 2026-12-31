@@ -2,6 +2,8 @@
 
 Aplicación personal de finanzas con una interfaz mobile-first, almacenamiento local o sincronización opcional con Supabase, y consultas de Binance de solo lectura.
 
+**App publicada:** https://mi-quincena-ten.vercel.app
+
 ## Desarrollo local
 
 ```bash
